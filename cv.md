@@ -8,12 +8,17 @@ London, UK &nbsp;·&nbsp; [theowindebank.co.uk](https://theowindebank.co.uk) &nb
 
 ### Gradient Labs
 
-#### Staff Engineer
+#### Senior Backend Engineer
 Jul 2024 – Present · London, UK
 
-- Most tenured engineer and one of the most prolific - #1 author of the surviving codebase, with contributions spanning backend, infrastructure, frontend, and tooling.
+- Most tenured engineer and one of the most prolific, with contributions spanning backend, infrastructure, frontend, and tooling.
+- Built and led delivery of the platform-wide GitHub integration behind [Collaborate](https://gradient-labs.ai/blog/introducing-collaborate-improve-your-ai-agent-like-code) - the new feature that lets teams improve their AI agent like code, with the agent's procedures, tools, and tests versioned in a git repository and every behaviour change shipped as a reviewed pull request.
+- Built the shared skills system that most of the company now operates on - a common foundation for defining and reusing agent capabilities across teams.
 - Built MCP infrastructure end-to-end: connectors allowing companies to expose their own tools to the agent via MCP, and servers exposing Gradient's APIs to customers - including OAuth flows, connection state management, and frontend management UI.
-- Built the resources system (how customers deterministically provide data to the agent), the tools system (how the agent fetches data and interacts with customer systems on demand), and the foundations for [human-in-the-loop](https://gradient-labs.ai/blog/ask-a-human) flows - including general asynchronous tool execution.
+- Built the core of how the agent accesses and acts on customer data:
+  - The resources system - how customers deterministically provide data to the agent.
+  - The tools system - how the agent fetches data and interacts with customer systems on demand.
+  - Foundations for [human-in-the-loop](https://gradient-labs.ai/blog/ask-a-human) flows, including general asynchronous tool execution.
 - Significant contributor to [outbound conversations](https://gradient-labs.ai/product/outbound) (that's me in the video!); designed and built the batch system enabling the agent to initiate and manage large volumes of customer conversations at scale.
 - Built real-time streaming infrastructure for the conversation timeline, giving full visibility into agent reasoning, tool calls, and knowledge retrieval as they happen.
 - Major contributor to third-party support platform integrations: Freshdesk, Freshchat, Zendesk, and Intercom.
@@ -31,7 +36,7 @@ May 2024 – Jul 2024 · London, UK
 Jun 2022 – May 2024 · London, UK
 
 - Founding backend engineer on the squad that rebuilt Monzo's Home screen - one of the most central surfaces in the app, serving both customers and internal teams building on top of it.
-- Collaborated with backend and mobile engineers to build the ['Overview' framework](https://monzo.com/blog/how-we-built-the-new-home-screen): a server-driven, extensible system allowing other squads to contribute to and customise Home, effectively making the squad a platform team within Monzo.
+- Built the ['Overview' framework](https://monzo.com/blog/how-we-built-the-new-home-screen) with backend and mobile engineers: a server-driven, extensible platform that let other squads across Monzo build, contribute to, and customise Home - internal tooling that effectively turned the squad into a platform team.
 - Became deeply fluent in Go, taking on complex backend work across a high-traffic, cross-team surface.
 
 #### Senior Data Engineer, Analytics
