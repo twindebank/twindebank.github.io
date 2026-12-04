@@ -13,17 +13,29 @@ Platform and backend engineer who builds the infrastructure and tooling that mak
 #### Senior Backend Engineer
 Jul 2024 – Present · London, UK
 
-- Most tenured engineer and one of the most prolific, working across infrastructure, developer tooling, backend and frontend. Over 1,000 PRs merged between October and early December 2026.
-- Designed and led the platform for running AI coding agents unattended. Each job gets a disposable sandbox, credentials stay behind a gateway outside it, and an MCP proxy exposes only the tools the job is allowed. Each session reports its spend, timings and cache versions. It took a colleague's auto-resolver off her laptop and into production. Its first production sessions ran scheduled jobs and booted the full platform to test a change and open a PR with screenshots.
-- Rebuilt the local development loop on our Go/Temporal/Encore monorepo, where slow builds and crashing laptops had pushed engineers to test in staging. Ran a fork of Encore with matched benchmarks, staged releases and a rollback plan. Team telemetry showed the median test run falling from 84s to about 20s, and idle memory from 5.3 GB to under 0.9 GB.
-- Redesigned our Temporal wrappers across about 1,900 workflows and activities. The binary shrank from 475 to 299 MB and a full link fell from 75s to 22s. Rolled it out service by service, with a CI check so the cost cannot creep back.
-- After an outage left about 700 events dead-lettered, audited the 27 consumers for replay safety. Then made each one declare a recovery policy (enforced at compile time and in CI) and built operator tooling to inspect and dry-run a replay. Replayed 689 messages without duplicate side effects.
-- Owned Terraform, Grafana/Prometheus monitoring and alerting, and CI/CD. Added queue-age metrics, fixed queue-depth measurement across shards, and root-caused noisy pages such as a secret-read alert firing on legitimate cache builds.
-- Early Claude Code adopter. Built the worktree, review and terminal tooling the team uses to run many agents in parallel, plus agent-driven browser tests that exercise user journeys before merge (the first run caught a real bug). Presented this work at company all-hands, and onboard colleagues inside and outside engineering.
-- Built the GitHub integration behind [Collaborate](https://gradient-labs.ai/blog/introducing-collaborate-improve-your-ai-agent-like-code), which versions every customer's agent in git and ships each change as a reviewed PR. Migrated every production customer, rebuilding 47,625 historical versions as commits, and cut GitHub API calls per push by about 90%.
-- Built the core of how the agent uses customer data and systems: the resources, tools and shared skills systems, and MCP connectors and servers with OAuth. Also built async tool execution for [human-in-the-loop](https://gradient-labs.ai/blog/ask-a-human) flows. In a week these handle over a million resource attachments and 160,000 tool calls.
-- Built the batch system behind [outbound conversations](https://gradient-labs.ai/product/outbound) (that's me in the video!), real-time streaming of agent reasoning to the timeline, and major parts of the Freshworks and Zendesk integrations (with work on Intercom too). These integrations carried about 300,000 AI-answered conversations in November 2026.
-- Kept the public API, its reference docs and five client libraries in sync, with a contract check that flags any that fall behind.
+- Most tenured engineer and one of the most prolific, working across infrastructure, developer tooling, backend and frontend.
+- **Agent infrastructure.** Designed and led the platform for running AI coding agents unattended:
+  - A disposable sandbox per job, with credentials kept behind a gateway outside it.
+  - An MCP proxy that exposes only the tools each job is allowed.
+  - Spend, timing and cache telemetry for every session.
+  - It took a colleague's auto-resolver off her laptop and into production. The first sessions ran scheduled jobs and booted the full platform to test a change and open a PR with screenshots.
+- **Developer environments.** Rebuilt the local loop on our Go/Temporal/Encore monorepo, where slow builds and crashing laptops had pushed engineers to test in staging:
+  - Ran a fork of Encore with matched benchmarks, staged releases and a rollback plan. Across the team, the median test run fell from 84s to about 20s and idle memory from 5.3 GB to under 0.9 GB.
+  - Redesigned our Temporal wrappers across about 1,900 workflows and activities. The binary shrank from 475 to 299 MB and a full link from 75s to 22s, with a CI check so the cost cannot creep back.
+- **Reliability.** After an outage left about 700 events dead-lettered:
+  - Audited all 27 downstream consumers for replay safety.
+  - Made each one declare a recovery policy, enforced at compile time and in CI.
+  - Built operator tooling to inspect and dry-run a replay, then replayed 689 messages with no duplicate side effects.
+- **Infrastructure and observability.** Owned Terraform, Grafana/Prometheus monitoring and alerting, and CI/CD. Added queue-age metrics, fixed queue-depth measurement across shards, and root-caused noisy pages.
+- **Agent-first engineering.** Early Claude Code adopter:
+  - Built the worktree, review and terminal tooling the team uses to run many agents in parallel.
+  - Built agent-driven browser tests that walk through user journeys before merge. The first run caught a real bug.
+  - Presented this work at company all-hands, and onboard colleagues inside and outside engineering.
+- **Product platform.**
+  - Built the GitHub integration behind [Collaborate](https://gradient-labs.ai/blog/introducing-collaborate-improve-your-ai-agent-like-code), which versions every customer's agent in git and ships each change as a reviewed PR. Migrated every production customer, rebuilding 47,625 historical versions as commits, and cut GitHub API calls per push by about 90%.
+  - Built the resources, tools and shared skills systems, async tool execution for [human-in-the-loop](https://gradient-labs.ai/blog/ask-a-human) flows, and MCP connectors and servers with OAuth. *They handle over a million resource attachments and 160,000 tool calls a week.*
+  - Built the batch system behind [outbound conversations](https://gradient-labs.ai/product/outbound) (that's me in the video!), real-time streaming of agent reasoning to the timeline, and major parts of the Freshworks and Zendesk integrations, plus work on Intercom. *These integrations carried about 300,000 AI-answered conversations in November 2026.*
+  - Kept the public API, its reference docs and five client libraries in sync, with a contract check that flags any that fall behind.
 
 ### Monzo Bank
 

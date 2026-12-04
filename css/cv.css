@@ -210,3 +210,14 @@ a:hover { color: #fff; }
   h3, h4 { page-break-after: avoid; }
   ul { page-break-inside: avoid; }
 }
+
+/* Nested bullets, bold group labels and italic figures */
+li strong { color: #e6e6e6; font-weight: 600; }
+li em { color: #b5b5b5; }
+ul ul { margin: 3px 0 6px; padding-left: 16px; }
+ul ul li { color: #8a8a8a; list-style-type: circle; }
+@media print {
+  li strong { color: #000; }
+  li em { color: #333; }
+  ul ul li { color: #444; }
+}
