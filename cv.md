@@ -2,7 +2,7 @@
 
 London, UK &nbsp;·&nbsp; [theowindebank.co.uk](https://theowindebank.co.uk) &nbsp;·&nbsp; [github/twindebank](https://github.com/twindebank) &nbsp;·&nbsp; [linkedin/theowindebank](https://linkedin.com/in/theowindebank)
 
-Platform and backend engineer who builds the infrastructure and tooling that make other engineers fast: agent sandboxes, developer environments, durable workflows and data platforms. Go and Python, on Kubernetes, GCP and Terraform.
+Backend and platform engineer with nine years' experience. Lately I build developer tooling and agent infrastructure at an AI startup.
 
 ---
 
@@ -13,29 +13,12 @@ Platform and backend engineer who builds the infrastructure and tooling that mak
 #### Senior Backend Engineer
 Jul 2024 – Present · London, UK
 
-- Most tenured engineer and one of the most prolific, working across infrastructure, developer tooling, backend and frontend.
-- **Agent infrastructure.** Designed and led the platform for running AI coding agents unattended:
-  - A disposable sandbox per job, with credentials kept behind a gateway outside it.
-  - An MCP proxy that exposes only the tools each job is allowed.
-  - Spend, timing and cache telemetry for every session.
-  - It took a colleague's auto-resolver off her laptop and into production. The first sessions ran scheduled jobs and booted the full platform to test a change and open a PR with screenshots.
-- **Developer environments.** Rebuilt the local loop on our Go/Temporal/Encore monorepo, where slow builds and crashing laptops had pushed engineers to test in staging:
-  - Ran a fork of Encore with matched benchmarks, staged releases and a rollback plan. Across the team, the median test run fell from 84s to about 20s and idle memory from 5.3 GB to under 0.9 GB.
-  - Redesigned our Temporal wrappers across about 1,900 workflows and activities. The binary shrank from 475 to 299 MB and a full link from 75s to 22s, with a CI check so the cost cannot creep back.
-- **Reliability.** After an outage left about 700 events dead-lettered:
-  - Audited all 27 downstream consumers for replay safety.
-  - Made each one declare a recovery policy, enforced at compile time and in CI.
-  - Built operator tooling to inspect and dry-run a replay, then replayed 689 messages with no duplicate side effects.
-- **Infrastructure and observability.** Owned Terraform, Grafana/Prometheus monitoring and alerting, and CI/CD. Added queue-age metrics, fixed queue-depth measurement across shards, and root-caused noisy pages.
-- **Agent-first engineering.** Early Claude Code adopter:
-  - Built the worktree, review and terminal tooling the team uses to run many agents in parallel.
-  - Built agent-driven browser tests that walk through user journeys before merge. The first run caught a real bug.
-  - Presented this work at company all-hands, and onboard colleagues inside and outside engineering.
-- **Product platform.**
-  - Built the GitHub integration behind [Collaborate](https://gradient-labs.ai/blog/introducing-collaborate-improve-your-ai-agent-like-code), which versions every customer's agent in git and ships each change as a reviewed PR. Migrated every production customer, rebuilding 47,625 historical versions as commits, and cut GitHub API calls per push by about 90%.
-  - Built the resources, tools and shared skills systems, async tool execution for [human-in-the-loop](https://gradient-labs.ai/blog/ask-a-human) flows, and MCP connectors and servers with OAuth. *They handle over a million resource attachments and 160,000 tool calls a week.*
-  - Built the batch system behind [outbound conversations](https://gradient-labs.ai/product/outbound) (that's me in the video!), real-time streaming of agent reasoning to the timeline, and major parts of the Freshworks and Zendesk integrations, plus work on Intercom. *These integrations carried about 300,000 AI-answered conversations in November 2026.*
-  - Kept the public API, its reference docs and five client libraries in sync, with a contract check that flags any that fall behind.
+- Built the platform we run coding agents on in the cloud: isolated sandboxes, a credential gateway and an MCP proxy (Go, Kubernetes, Terraform).
+- Cut local test runs from 84s to ~20s and idle memory by 85% for the whole engineering team, through a fork of Encore and a Temporal refactor.
+- Made 27 event consumers safe to replay after a queue outage, then replayed 689 messages with no duplicates.
+- Built the GitHub integration behind [Collaborate](https://gradient-labs.ai/blog/introducing-collaborate-improve-your-ai-agent-like-code), moved every customer onto it and cut GitHub API usage by 90%.
+- Built the agent's tools, data and [human-in-the-loop](https://gradient-labs.ai/blog/ask-a-human) layer and the [outbound](https://gradient-labs.ai/product/outbound) batch system. They now serve 160K tool calls a week.
+- Owned infrastructure and monitoring (Terraform, Grafana, Prometheus, CI/CD) and led the team's move to agent-driven development with Claude Code.
 
 ### Monzo Bank
 
@@ -74,7 +57,7 @@ Dec 2018 – Mar 2019 · London, UK
 Nov 2017 – Mar 2019 · London, UK
 
 - Part of BBC Datalab from its early formation - helped build BBC+, the first BBC app to serve fully automated ML recommendations, built from scratch on a Kubernetes/GCP microservice architecture.
-- Worked on the follow-on internal ML platform for data scientists: deployed JupyterHub on Kubernetes with audited access to user and content data, and built tooling to version data and graph pipeline dependencies so experiments were reproducible.
+- Built an internal ML platform for data scientists: JupyterHub on Kubernetes with audited data access, and versioned, reproducible pipelines.
 - [Spoke at PyData London 2018](https://pydata.org/london2018/speaker/profile/140/).
 
 ### Cue Sense Ltd.
@@ -124,4 +107,6 @@ Sep 2013 – Jun 2017 · St. Catherine's College · 2.i (68)
 
 ## Skills
 
-Go · Python · Kubernetes · GCP · Terraform · Docker · Grafana · Prometheus · CI/CD · Temporal · Distributed Systems · AI agents (Claude Code, Codex, MCP) · Developer tooling · Kafka · SQL · BigQuery · dbt · Airflow · ElasticSearch · Encore · TypeScript / React · Machine Learning · Public Speaking
+**Languages** Go · Python · SQL · TypeScript  
+**Infrastructure** Kubernetes · GCP · Terraform · Docker · Temporal · Kafka · Grafana · Prometheus · CI/CD  
+**AI and data** Claude Code · Codex · MCP · BigQuery · dbt · Airflow · Machine learning
