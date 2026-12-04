@@ -2,6 +2,8 @@
 
 London, UK &nbsp;·&nbsp; [theowindebank.co.uk](https://theowindebank.co.uk) &nbsp;·&nbsp; [github/twindebank](https://github.com/twindebank) &nbsp;·&nbsp; [linkedin/theowindebank](https://linkedin.com/in/theowindebank)
 
+Platform and backend engineer who builds the infrastructure and tooling that make other engineers fast: agent sandboxes, developer environments, durable workflows and data platforms. Go and Python, on Kubernetes, GCP and Terraform.
+
 ---
 
 ## Experience
@@ -11,21 +13,17 @@ London, UK &nbsp;·&nbsp; [theowindebank.co.uk](https://theowindebank.co.uk) &nb
 #### Senior Backend Engineer
 Jul 2024 – Present · London, UK
 
-- Most tenured engineer and one of the most prolific, with contributions spanning backend, infrastructure, frontend, and tooling.
-- Built and led delivery of the platform-wide GitHub integration behind [Collaborate](https://gradient-labs.ai/blog/introducing-collaborate-improve-your-ai-agent-like-code) - the new feature that lets teams improve their AI agent like code, with the agent's procedures, tools, and tests versioned in a git repository and every behaviour change shipped as a reviewed pull request.
-- Built the shared skills system that most of the company now operates on - a common foundation for defining and reusing agent capabilities across teams.
-- Built MCP infrastructure end-to-end: connectors allowing companies to expose their own tools to the agent via MCP, and servers exposing Gradient's APIs to customers - including OAuth flows, connection state management, and frontend management UI.
-- Built the core of how the agent accesses and acts on customer data:
-  - The resources system - how customers deterministically provide data to the agent.
-  - The tools system - how the agent fetches data and interacts with customer systems on demand.
-  - Foundations for [human-in-the-loop](https://gradient-labs.ai/blog/ask-a-human) flows, including general asynchronous tool execution.
-- Significant contributor to [outbound conversations](https://gradient-labs.ai/product/outbound) (that's me in the video!); designed and built the batch system enabling the agent to initiate and manage large volumes of customer conversations at scale.
-- Built real-time streaming infrastructure for the conversation timeline, giving full visibility into agent reasoning, tool calls, and knowledge retrieval as they happen.
-- Major contributor to third-party support platform integrations: Freshdesk, Freshchat, Zendesk, and Intercom.
-- Thrives on ambiguity - prefers a problem statement over a spec, and takes ownership of the full solution: shaping the design, pulling in the right people (design, frontend, data, other engineers), and driving it through to delivery.
-- Extensive Temporal experience - used throughout the platform for durable execution: async tool calls, resource refresh pipelines, outbound batch orchestration, conversation lifecycle management, and more.
-- Owned infrastructure across the board: Terraform, Grafana/Prometheus monitoring, alerting, and CI/CD - while regularly shipping product changes as a fully cross-stack engineer.
-- Early Claude Code adopter; built and advocated for worktree-based tooling that let the team parallelise AI-assisted development and meaningfully increase velocity.
+- Most tenured engineer and one of the most prolific, working across infrastructure, developer tooling, backend and frontend. Over 1,000 PRs merged between October and early December 2026.
+- Designed and led the platform for running AI coding agents unattended. Each job gets a disposable sandbox, credentials stay behind a gateway outside it, and an MCP proxy exposes only the tools the job is allowed. Each session reports its spend, timings and cache versions. It took a colleague's auto-resolver off her laptop and into production. Its first production sessions ran scheduled jobs and booted the full platform to test a change and open a PR with screenshots.
+- Rebuilt the local development loop on our Go/Temporal/Encore monorepo, where slow builds and crashing laptops had pushed engineers to test in staging. Ran a fork of Encore with matched benchmarks, staged releases and a rollback plan. Team telemetry showed the median test run falling from 84s to about 20s, and idle memory from 5.3 GB to under 0.9 GB.
+- Redesigned our Temporal wrappers across about 1,900 workflows and activities. The binary shrank from 475 to 299 MB and a full link fell from 75s to 22s. Rolled it out service by service, with a CI check so the cost cannot creep back.
+- After an outage left about 700 events dead-lettered, audited the 27 consumers for replay safety. Then made each one declare a recovery policy (enforced at compile time and in CI) and built operator tooling to inspect and dry-run a replay. Replayed 689 messages without duplicate side effects.
+- Owned Terraform, Grafana/Prometheus monitoring and alerting, and CI/CD. Added queue-age metrics, fixed queue-depth measurement across shards, and root-caused noisy pages such as a secret-read alert firing on legitimate cache builds.
+- Early Claude Code adopter. Built the worktree, review and terminal tooling the team uses to run many agents in parallel, plus agent-driven browser tests that exercise user journeys before merge (the first run caught a real bug). Presented this work at company all-hands, and onboard colleagues inside and outside engineering.
+- Built the GitHub integration behind [Collaborate](https://gradient-labs.ai/blog/introducing-collaborate-improve-your-ai-agent-like-code), which versions every customer's agent in git and ships each change as a reviewed PR. Migrated every production customer, rebuilding 47,625 historical versions as commits, and cut GitHub API calls per push by about 90%.
+- Built the core of how the agent uses customer data and systems: the resources, tools and shared skills systems, and MCP connectors and servers with OAuth. Also built async tool execution for [human-in-the-loop](https://gradient-labs.ai/blog/ask-a-human) flows. In a week these handle over a million resource attachments and 160,000 tool calls.
+- Built the batch system behind [outbound conversations](https://gradient-labs.ai/product/outbound) (that's me in the video!), real-time streaming of agent reasoning to the timeline, and major parts of the Freshworks and Zendesk integrations (with work on Intercom too). These integrations carried about 300,000 AI-answered conversations in November 2026.
+- Kept the public API, its reference docs and five client libraries in sync, with a contract check that flags any that fall behind.
 
 ### Monzo Bank
 
@@ -64,7 +62,7 @@ Dec 2018 – Mar 2019 · London, UK
 Nov 2017 – Mar 2019 · London, UK
 
 - Part of BBC Datalab from its early formation - helped build BBC+, the first BBC app to serve fully automated ML recommendations, built from scratch on a Kubernetes/GCP microservice architecture.
-- Worked on a subsequent internal ML platform, including deploying JupyterHub with audited access to user and content data, and building tooling to version data and graph pipeline dependencies for full reproducibility.
+- Worked on the follow-on internal ML platform for data scientists: deployed JupyterHub on Kubernetes with audited access to user and content data, and built tooling to version data and graph pipeline dependencies so experiments were reproducible.
 - [Spoke at PyData London 2018](https://pydata.org/london2018/speaker/profile/140/).
 
 ### Cue Sense Ltd.
@@ -114,4 +112,4 @@ Sep 2013 – Jun 2017 · St. Catherine's College · 2.i (68)
 
 ## Skills
 
-Go · Python · MCP · Claude Code · Temporal · Distributed Systems · Kubernetes · Terraform · GCP · Docker · Grafana · Prometheus · Kafka · SQL · dbt · Airflow · BigQuery · ElasticSearch · TypeScript / React / Next.js *(Claude Code assisted)* · Machine Learning · Encore · Public Speaking
+Go · Python · Kubernetes · GCP · Terraform · Docker · Grafana · Prometheus · CI/CD · Temporal · Distributed Systems · AI agents (Claude Code, Codex, MCP) · Developer tooling · Kafka · SQL · BigQuery · dbt · Airflow · ElasticSearch · Encore · TypeScript / React · Machine Learning · Public Speaking
