@@ -12,8 +12,10 @@ London, UK &nbsp;·&nbsp; [theowindebank.co.uk](https://theowindebank.co.uk) &nb
 Jul 2024 – Present · London, UK
 
 - Most tenured engineer and one of the most prolific, with contributions spanning backend, infrastructure, frontend, and tooling.
-- Built the remote agents platform - sandboxed, credential-isolated environments for running coding agents in the cloud. Used it to take an engineer's laptop-bound auto-resolver into production, and to run full-platform end-to-end tests that open PRs with screenshots.
-- Led a push on local developer experience: shipped a fork of Encore and re-architected our Temporal wrappers, taking median test runs from 84s to ~20s and idle memory from 5GB to under 1GB across the team.
+- Led a programme to tighten the shipping loop - how a change gets from an idea to tested and merged - as three connected projects, presented to the company at all-hands:
+  - Faster local development - shipped a fork of Encore and re-architected our Temporal wrappers so the whole backend runs on a laptop and reloads in seconds, taking median test runs from 84s to ~20s and idle memory from 5GB to under 1GB.
+  - Agent-driven QA - user journeys kept next to the code, which agents click through in the web app against seeded test companies before merge, reporting every step with screenshots.
+  - Remote agents platform - sandboxed, credential-isolated cloud environments where agents run unattended on a schedule, starting with an auto-resolver that fixes the errors Sentry reports, moved off an engineer's laptop into production.
 - Built and led delivery of the platform-wide GitHub integration behind [Collaborate](https://gradient-labs.ai/blog/introducing-collaborate-improve-your-ai-agent-like-code) - the new feature that lets teams improve their AI agent like code, with the agent's procedures, tools, and tests versioned in a git repository and every behaviour change shipped as a reviewed pull request.
 - Built the shared skills system that most of the company now operates on - a common foundation for defining and reusing agent capabilities across teams.
 - Built MCP infrastructure end-to-end: connectors allowing companies to expose their own tools to the agent via MCP, and servers exposing Gradient's APIs to customers - including OAuth flows, connection state management, and frontend management UI.
