@@ -208,7 +208,7 @@ a:hover { color: #fff; }
   li { color: #333; }
 
   h3, h4 { page-break-after: avoid; }
-  ul { page-break-inside: avoid; }
+  li { page-break-inside: avoid; }
 }
 
 /* Nested bullets, bold group labels and italic figures */
