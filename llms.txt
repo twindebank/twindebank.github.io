@@ -1,0 +1,15 @@
+# Theo Windebank
+
+> Backend and platform engineer in London. Currently at Gradient Labs, building developer tooling, agent infrastructure and the core of an AI customer-support agent. Previously Monzo (backend and data engineering) and the BBC (data engineering, ML platform).
+
+The CV on https://theowindebank.co.uk is rendered with JavaScript. These Markdown files have the same content without it.
+
+## CV
+
+- [CV](https://theowindebank.co.uk/cv.md): the CV as shown on the site
+- [CV, long version](https://theowindebank.co.uk/cv-full.md): more detail on each project, with figures and links
+
+## Elsewhere
+
+- [GitHub](https://github.com/twindebank)
+- [LinkedIn](https://linkedin.com/in/theowindebank)

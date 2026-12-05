@@ -39,6 +39,12 @@
     "url": "https://theowindebank.co.uk",
     "worksFor": { "@type": "Organization", "name": "Gradient Labs" },
     "alumniOf": { "@type": "EducationalOrganization", "name": "University of Oxford" },
+    "description": "Backend and platform engineer: developer tooling, agent infrastructure, durable workflows and data platforms. Long-form CV in Markdown at https://theowindebank.co.uk/cv-full.md",
+    "knowsAbout": ["Go", "Python", "Kubernetes", "Terraform", "GCP", "Temporal", "Model Context Protocol", "AI coding agents", "Developer tooling", "Data engineering", "dbt"],
+    "subjectOf": [
+      { "@type": "DigitalDocument", "name": "CV (Markdown)", "encodingFormat": "text/markdown", "url": "https://theowindebank.co.uk/cv.md" },
+      { "@type": "DigitalDocument", "name": "CV, long version (Markdown)", "encodingFormat": "text/markdown", "url": "https://theowindebank.co.uk/cv-full.md" }
+    ],
     "sameAs": [
       "https://github.com/twindebank",
       "https://linkedin.com/in/theowindebank"
@@ -46,6 +52,9 @@
   }
   </script>
 
+  <!-- Plain-text copies for agents and other tools that do not run JavaScript -->
+  <link rel="alternate" type="text/markdown" href="https://theowindebank.co.uk/cv.md" title="CV (Markdown)">
+  <link rel="alternate" type="text/markdown" href="https://theowindebank.co.uk/cv-full.md" title="CV, long version (Markdown)">
   <link rel="icon" type="image/png" href="favicon.png">
   <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/cv.css">
@@ -54,7 +63,13 @@
 <body>
   <div id="cv">
     <button id="pdf-btn" onclick="window.print()">PDF</button>
-    <div id="content">Loading...</div>
+    <div id="content">
+      <noscript>
+        <p>This CV is rendered with JavaScript. The same content is available as Markdown:
+        <a href="cv.md">cv.md</a> (short) and <a href="cv-full.md">cv-full.md</a> (long version, more detail on each project).</p>
+      </noscript>
+      Loading...
+    </div>
   </div>
   <script>
     const logos = {
