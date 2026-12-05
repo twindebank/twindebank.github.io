@@ -102,7 +102,7 @@ Sep 2013 – Jun 2017 · St. Catherine's College · 2.i (68)
 
 **Running**
 
-> Hackney Half *Sep '21* · Royal Parks Half *Oct '24* · Kingston Half *Oct '24* · TTP Cambridge Half *Mar '25* · Brighton Marathon *Apr '25* · Oxford Half *Oct '25* · TCS Amsterdam Marathon *Oct '25* · EDP Lisbon Half *Mar '26* · Camino Lea Valley 50km Ultra *Mar '26* · Hackney Half *May '26* · Cardiff Half *Oct '26* · Maverick Jurassic Coast 54km Ultra *Oct '26* · Malta Half *Nov '26*
+> Hackney Half *Sep '21* · Royal Parks Half *Oct '24* · Kingston Half *Oct '24* · TTP Cambridge Half *Mar '25* · Brighton Marathon *Apr '25* · Oxford Half *Oct '25* · TCS Amsterdam Marathon *Oct '25* · RunThrough London Half *Mar '26* · EDP Lisbon Half *Mar '26* · Camino Lea Valley 50km Ultra *Mar '26* · Hackney Half *May '26* · Cardiff Half *Oct '26* · Maverick Jurassic Coast 54km Ultra *Oct '26* · Malta Half *Nov '26*
 
 **[Tour Aotearoa](https://www.touraotearoa.nz/p/home.html)**
 
