@@ -28,7 +28,6 @@ Jul 2024 – Present · London, UK
 - Major contributor to third-party support platform integrations: Freshdesk, Freshchat, Zendesk, and Intercom.
 - Extensive Temporal experience - used throughout the platform for durable execution: async tool calls, resource refresh pipelines, outbound batch orchestration, conversation lifecycle management, and more.
 - Owned infrastructure across the board: Terraform, Grafana/Prometheus monitoring, alerting, and CI/CD - while regularly shipping product changes as a fully cross-stack engineer.
-- Early Claude Code adopter; built and advocated for worktree-based tooling that let the team parallelise AI-assisted development and meaningfully increase velocity.
 
 ### Monzo Bank
 
