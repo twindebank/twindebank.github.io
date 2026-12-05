@@ -16,17 +16,17 @@ Jul 2024 – Present · London, UK
 Gradient Labs builds AI agents that handle customer support and operations for regulated companies such as banks and fintechs. I'm its longest-serving engineer and have worked across backend, infrastructure, frontend and tooling.
 
 - Led a programme to close the **shipping loop** - so any signal that needs a product change, from a customer complaint to a Sentry error to a slow user journey, can be fixed, tested and shipped end to end, with the aim of needing no human in the loop. Three connected projects (Oct-Dec 2026):
-  - **Fast development environments** - made the whole platform quick to run for development, so developers and remote agents alike can change and test it in seconds.
-    - Maintained a fork of [Encore](https://encore.dev), our Go backend framework, with matched benchmarks, staged releases and a rollback plan, and sent the general fixes upstream ([18 PRs merged](https://github.com/encoredev/encore/pulls?q=is%3Apr+is%3Amerged+author%3Atwindebank)).
-    - Re-architected our Temporal workflow and activity wrappers across about 1,900 definitions: the application binary shrank from 475 MB to 299 MB and a full link from 75s to 22s, with a CI check so the cost cannot creep back.
-    - Across the team, median `encore test` runs fell from 84s to about 20s and idle memory from about 5 GB to under 1 GB. On a benchmark machine, a clean start of the whole platform fell from 237s to under 31s.
-  - **Agent-driven QA** - user journeys written as versioned files next to the product code, which agents click through in the web app before merge.
-    - Test companies are seeded with tools, procedures and branches, and expire on their own.
-    - Each step is marked pass or fail, with screenshots and timings, and the coding agent fixes what fails. The first run caught a real bug.
   - **Remote agents platform** - sandboxed cloud environments where agents run unattended on a schedule.
     - Each job gets a disposable sandbox. Credentials stay behind a gateway outside it, and an MCP proxy exposes only the tools the job is allowed.
     - Session spend, timings and cache versions are recorded, and owners can watch and steer sessions.
     - Its first workload was an auto-resolver that fixes the errors Sentry reports, moved off an engineer's laptop into production. Sessions can also boot the full platform, test a change and open a PR with screenshots.
+  - **Agent-driven QA** - user journeys written as versioned files next to the product code, which agents click through in the web app before merge.
+    - Test companies are seeded with tools, procedures and branches, and expire on their own.
+    - Each step is marked pass or fail, with screenshots and timings, and the coding agent fixes what fails. The first run caught a real bug.
+  - **Fast development environments** - made the whole platform quick to run for development, so developers and remote agents alike can change and test it in seconds.
+    - Maintained a fork of [Encore](https://encore.dev), our Go backend framework, with matched benchmarks, staged releases and a rollback plan, and sent the general fixes upstream ([18 PRs merged](https://github.com/encoredev/encore/pulls?q=is%3Apr+is%3Amerged+author%3Atwindebank)).
+    - Re-architected our Temporal workflow and activity wrappers across about 1,900 definitions: the application binary shrank from 475 MB to 299 MB and a full link from 75s to 22s, with a CI check so the cost cannot creep back.
+    - Across the team, median `encore test` runs fell from 84s to about 20s and idle memory from about 5 GB to under 1 GB. On a benchmark machine, a clean start of the whole platform fell from 237s to under 31s.
 - Built and led delivery of the platform-wide **GitHub integration** behind [Collaborate](https://gradient-labs.ai/blog/introducing-collaborate-improve-your-ai-agent-like-code) - the feature that lets teams improve their AI agent like code, with the agent's procedures, tools and tests versioned in a git repository and every behaviour change shipped as a reviewed pull request.
   - Migrated every production customer onto it, rebuilding 47,625 historical procedure versions as git commits and keeping people's drafts on their own branches.
   - Cut GitHub API calls per branch push by about 90% with a blob cache and batched reads.
