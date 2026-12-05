@@ -26,7 +26,6 @@ Jul 2024 – Present · London, UK
 - Significant contributor to [outbound conversations](https://gradient-labs.ai/product/outbound) (that's me in the video!); designed and built the batch system enabling the agent to initiate and manage large volumes of customer conversations at scale.
 - Built real-time streaming infrastructure for the conversation timeline, giving full visibility into agent reasoning, tool calls, and knowledge retrieval as they happen.
 - Major contributor to third-party support platform integrations: Freshdesk, Freshchat, Zendesk, and Intercom.
-- Thrives on ambiguity - prefers a problem statement over a spec, and takes ownership of the full solution: shaping the design, pulling in the right people (design, frontend, data, other engineers), and driving it through to delivery.
 - Extensive Temporal experience - used throughout the platform for durable execution: async tool calls, resource refresh pipelines, outbound batch orchestration, conversation lifecycle management, and more.
 - Owned infrastructure across the board: Terraform, Grafana/Prometheus monitoring, alerting, and CI/CD - while regularly shipping product changes as a fully cross-stack engineer.
 - Early Claude Code adopter; built and advocated for worktree-based tooling that let the team parallelise AI-assisted development and meaningfully increase velocity.
