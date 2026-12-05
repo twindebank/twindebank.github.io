@@ -12,7 +12,7 @@ London, UK &nbsp;·&nbsp; [theowindebank.co.uk](https://theowindebank.co.uk) &nb
 Jul 2024 – Present · London, UK
 
 - **Most tenured engineer** and one of the most prolific, with contributions spanning backend, infrastructure, frontend, and tooling.
-- Led a programme to tighten the **shipping loop** - how a change gets from an idea to tested and merged - as three connected projects, presented to the company at all-hands:
+- Led a programme to close the **shipping loop** - so any signal that needs a product change, from a customer complaint to a Sentry error, can be fixed, tested and shipped end to end, with the aim of needing no human in the loop - through three connected projects:
   - **Faster local development** - shipped a fork of Encore (with [18 PRs merged upstream](https://github.com/encoredev/encore/pulls?q=is%3Apr+is%3Amerged+author%3Atwindebank)) and re-architected our Temporal wrappers so the whole backend runs on a laptop and reloads in seconds, taking median test runs from 84s to ~20s and idle memory from 5GB to under 1GB.
   - **Agent-driven QA** - user journeys kept next to the code, which agents click through in the web app against seeded test companies before merge, reporting every step with screenshots.
   - **Remote agents platform** - sandboxed, credential-isolated cloud environments where agents run unattended on a schedule, starting with an auto-resolver that fixes the errors Sentry reports, moved off an engineer's laptop into production.
