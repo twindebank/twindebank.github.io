@@ -13,7 +13,7 @@ Jul 2024 – Present · London, UK
 
 - Most tenured engineer and one of the most prolific, with contributions spanning backend, infrastructure, frontend, and tooling.
 - Led a programme to tighten the shipping loop - how a change gets from an idea to tested and merged - as three connected projects, presented to the company at all-hands:
-  - Faster local development - shipped a fork of Encore and re-architected our Temporal wrappers so the whole backend runs on a laptop and reloads in seconds, taking median test runs from 84s to ~20s and idle memory from 5GB to under 1GB.
+  - Faster local development - shipped a fork of Encore, upstreaming the fixes as [18 merged PRs to Encore](https://github.com/encoredev/encore/pulls?q=is%3Apr+author%3Atwindebank), and re-architected our Temporal wrappers so the whole backend runs on a laptop and reloads in seconds, taking median test runs from 84s to ~20s and idle memory from 5GB to under 1GB.
   - Agent-driven QA - user journeys kept next to the code, which agents click through in the web app against seeded test companies before merge, reporting every step with screenshots.
   - Remote agents platform - sandboxed, credential-isolated cloud environments where agents run unattended on a schedule, starting with an auto-resolver that fixes the errors Sentry reports, moved off an engineer's laptop into production.
 - Built and led delivery of the platform-wide GitHub integration behind [Collaborate](https://gradient-labs.ai/blog/introducing-collaborate-improve-your-ai-agent-like-code) - the new feature that lets teams improve their AI agent like code, with the agent's procedures, tools, and tests versioned in a git repository and every behaviour change shipped as a reviewed pull request.
